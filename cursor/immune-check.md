@@ -34,3 +34,7 @@ Use the first scanner available; if none, fall back to the built-in pattern pass
 - **Rotate, don't just delete, live secrets** — removal hides, rotation neutralizes.
 - **Scan what crosses, not the whole body** — proportional to what actually leaves.
 - **Stack-agnostic** — whatever scanner you have; the built-in pass means there's never an excuse to skip.
+
+## Firing marker
+
+Runs in prose leave no trace, and untraced is indistinguishable from dormant. At the start of a prose run record it — `organ-fired.py --mark immune-check "<why>"` (ships with proprioception), or `[organ:immune-check] <why>` as the first output line.

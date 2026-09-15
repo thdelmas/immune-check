@@ -90,3 +90,13 @@ Report a verdict:
 - **Rotate, don't just delete, live secrets.** The moment it crossed, exposure happened. Removal hides; rotation neutralizes.
 - **Scan what crosses, not the whole body.** The diff, the payload, the published subset — proportional to what actually leaves.
 - **Stack-agnostic.** Whatever scanner you have, the antigen classes are universal; the built-in pass means there's never an excuse to skip the check.
+
+## Firing marker
+
+An organ that leaves no trace is indistinguishable from one that never ran. When this organ's cycle runs in prose — no skill call, no script — record the firing at its start so the body's pulse ([proprioception](https://github.com/thdelmas/proprioception)) can see it:
+
+```
+organ-fired.py --mark immune-check "<one-line why>"
+```
+
+`organ-fired.py` ships with proprioception. Without it, emit `[organ:immune-check] <why>` as the first line of output. A host with tool hooks traces invoked runs on its own; the marker is for the runs it cannot see.
